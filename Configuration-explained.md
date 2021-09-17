@@ -170,6 +170,6 @@ Processor with args:
 ```
 
 You can list all available processors by running:
-```
+```bash
 music_bg info -p
 ```
