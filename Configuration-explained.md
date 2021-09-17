@@ -20,8 +20,7 @@ Every layer in music_bg is an image that is produced by processors in a processo
 So in config file we must define all layers and processors for each layer.
 
 Image is copied in each layer so processors can change it in a way they want.
-
-To form a resulting image, image is passed through all processors  
+To form a resulting image, image is passed through all processors in a layer **sequentially**.
 
 ### Processors
 
@@ -57,3 +56,40 @@ music_bg info -v
 ```
 
 ## Syntax of the configuration file
+
+Let's take a look on a configuration file
+with two layers.
+
+```json
+{
+  "log_level": "DEBUG",
+  "blender": [],
+  "set_command": "feh --bg-fill \"{0}\"",
+  "reset_command": "nitrogen --restore",
+  "screen_resolution_command": "xrandr | grep '*' | cut -d' ' -f4 | sort --human-numeric-sort --reverse | head -n 1",
+  "layers": [{
+      "name": "background",
+      "processors": [{
+          "name": "fit",
+          "args": {
+            "width": "{screen.width}",
+            "height": "{screen.height}"
+          }
+        }
+      ]
+    },
+    {
+      "name": "foreground",
+      "processors": [{
+        "name": "resize",
+        "args": {
+          "width": 650,
+          "height": 650
+        }
+      }]
+    }
+  ]
+}
+```
+
+ 
