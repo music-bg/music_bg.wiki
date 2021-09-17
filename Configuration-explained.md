@@ -134,4 +134,36 @@ List of layers.
 
 #### Layer
 
-layer has name and list of processors.
+Each layer has name and list of processors.
+names are used in blender or simply ignored.
+
+As an example:
+```
+{
+   "name": "layer1",
+   "processors": [
+      ...
+   ]
+}
+```
+
+### processors
+
+Each processor has name and optional args.
+
+E.G. processor without args:
+```
+{
+   "name": "noop"
+}
+```
+Processor with args:
+```
+{
+   "name": "resize", 
+   "args": {
+      "width": 650,
+      "height": 650 
+   }
+}
+```
