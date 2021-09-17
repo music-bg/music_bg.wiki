@@ -1,3 +1,5 @@
+# Centered cover
+
 ### Config
 ```json
 {
@@ -32,7 +34,7 @@
 ![](https://raw.githubusercontent.com/music-bg/music_bg/master/images/wiki/config1.png)
 
 ----------------
-Blurred back (music_bg_extra required)
+# Blurred back (music_bg_extra required)
 
 ### Config
 ```json
@@ -78,7 +80,7 @@ Blurred back (music_bg_extra required)
 ![](https://raw.githubusercontent.com/music-bg/music_bg/master/images/wiki/config2.png)
 
 ----------------
-Blurred background with circled center (music_bg_extra required)
+# Blurred background with circled center (music_bg_extra required)
 
 ### Config
 ```json
