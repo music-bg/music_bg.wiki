@@ -13,17 +13,34 @@ Table of contents:
 
 ### Wallpaper
 Every wallpaper has layers, and every layer is an image. This is the main idea.
-You can build image by merging multiple image in one.
+You can build image by merging multiple image into one.
 
 ### Layers
 Every layer in music_bg is an image that is produced by processors in a processor-pipeline.
 So in config file we must define all layers and processors for each layer.
 
+Image is copied in each layer so processors can change it in a way they want.
+
+To form a resulting image, image is passed through all processors  
+
 ### Processors
 
 Each processor is a function with at least one input parameter and exactly one output (a resulting image).
-Every processor may has parameters, so users can adjust them. 
+Every processor may has additional parameters, so users can adjust them through config file.
 
+### Variables
 
+Variables are defined keywords that you can use in your configuration file.
+You can pass the in arguments for processors like this:
 
-Processor is 
+```json
+{
+   "name": "fit",
+   "args": {
+      "width": "{screen.width}",
+      "height": "{screen.height}"
+   }
+}
+```
+
+screen is a default variable. You can install additional variables by installing plugins.
