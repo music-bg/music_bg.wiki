@@ -9,9 +9,21 @@ Table of contents:
 
 ## Explanation how it works
 
-Every image has layers, and every layer is an image. This is the main idea.
-So you can build image by merging them one onto another.
+![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBTUkNbU291cmNlIGFsYnVtIGNvdmVyXVxuICAgIFNSQyAtLT4gfENvcHkgaW1hZ2V8IEwxQVxuICAgIFNSQyAtLT4gfENvcHkgaW1hZ2V8IEwyQVxuICAgIHN1YmdyYXBoIExheWVyIDFcbiAgICAgICAgTDFBW1Byb2Nlc3NvcjFdIC0tPiBMMUJcbiAgICAgICAgTDFCW1Byb2Nlc3NvcjJdXG4gICAgZW5kXG4gICAgc3ViZ3JhcGggTGF5ZXIgMlxuICAgICAgICBMMkFbUHJvY2Vzc29yMV0gLS0-IEwyQiAtLT4gTDJDXG4gICAgICAgIEwyQltQcm9jZXNzb3IyXVxuICAgICAgICBMMkNbUHJvY2Vzc29yM11cbiAgICBlbmRcblxuICAgIE1FUkdFUltNZXJnZSBsYXllcnNdXG5cbiAgICBMMUIgLS0-IE1FUkdFUlxuICAgIEwyQyAtLT4gTUVSR0VSXG5cbiAgICBNRVJHRVIgLS0-IFJFU1tSZXN1bHRpbmcgaW1hZ2VdIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifSwidXBkYXRlRWRpdG9yIjp0cnVlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6dHJ1ZX0)
 
-Every layer in music_bg is an image that is produced by processors pipeline.
+### Wallpaper
+Every wallpaper has layers, and every layer is an image. This is the main idea.
+You can build image by merging multiple image in one.
+
+### Layers
+Every layer in music_bg is an image that is produced by processors in a processor-pipeline.
 So in config file we must define all layers and processors for each layer.
-But it's really simple.
+
+### Processors
+
+Each processor is a function with at least one input parameter and exactly one output (a resulting image).
+Every processor may has parameters, so users can adjust them. 
+
+
+
+Processor is 
