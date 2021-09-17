@@ -28,6 +28,12 @@ To form a resulting image, image is passed through all processors
 Each processor is a function with at least one input parameter and exactly one output (a resulting image).
 Every processor may has additional parameters, so users can adjust them through config file.
 
+
+You can list available processors by running
+```
+music_bg info -p
+```
+
 ### Variables
 
 Variables are defined keywords that you can use in your configuration file.
@@ -44,3 +50,10 @@ You can pass the in arguments for processors like this:
 ```
 
 screen is a default variable. You can install additional variables by installing plugins.
+
+You can list available variables by running the following command:
+```bash
+music_bg info -v
+```
+
+## Syntax of the configuration file
