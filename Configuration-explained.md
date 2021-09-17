@@ -92,4 +92,27 @@ with two layers.
 }
 ```
 
- 
+### log_level
+This is parameter that defines level of logging.
+Possible values are:
+* ERROR (Only errors will be printed out);
+* INFO  (Errors and some basic infO);
+* DEBUG (Everything will be printed);
+
+### blender
+Blender is an array of layer names, that shows how layers must be merged.
+If blender is empty or undefined, layers merged sequentially (Each next layer placed in the center of previous one).
+
+for example you have 2 layers with following names:
+* foreground
+* background
+
+And you want to place foreground on top of background. To achieve this use this blender: 
+```
+"blender": ["background", "foreground"]
+```
+That's it.
+
+### set_command
+
+Command that executed to set new wallpaper. 
