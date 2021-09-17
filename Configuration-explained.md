@@ -152,13 +152,14 @@ As an example:
 Each processor has name and optional args.
 
 E.G. processor without args:
-```
+```json
 {
    "name": "noop"
 }
 ```
+
 Processor with args:
-```
+```json
 {
    "name": "resize", 
    "args": {
@@ -166,4 +167,9 @@ Processor with args:
       "height": 650 
    }
 }
+```
+
+You can list all available processors by running:
+```
+music_bg info -p
 ```
