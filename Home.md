@@ -8,5 +8,5 @@ If you haven't install music_bg yet, check out the [Installation](https://github
 Table of content:
 * [Home](https://github.com/music-bg/music_bg/wiki)
 * [Configuration explained](https://github.com/music-bg/music_bg/wiki/Configuration-explained)
-* [Configuration examples](https://github.com/music-bg/music_bg/wiki/Example-configurations)
+* [Config examples](https://github.com/music-bg/music_bg/wiki/Example-configurations)
 * [Writing plugins](https://github.com/music-bg/music_bg/wiki/Writing-plugins)
