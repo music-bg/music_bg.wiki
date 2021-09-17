@@ -115,4 +115,21 @@ That's it.
 
 ### set_command
 
-Command that executed to set new wallpaper. 
+Command that executed to set new wallpaper. The "{0}" is replaced with actual path to image.
+
+### reset_command
+
+Command to reset background to it's original state.
+
+### screen_resolution_command
+
+This command is used to determine resolution of the biggest screen. 
+This command must return a string with format as "WIDTHxHEIGHT" E.G "1920x1080".
+
+### layers
+
+List of layers.
+
+#### Layer
+
+layer has name and list of processors.
