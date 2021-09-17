@@ -4,7 +4,7 @@
 
 Table of contents:
 * [Explanation how it works](#explanation-how-it-works)
-* Syntax of the configuration file
+* [Syntax of the configuration file](#syntax-of-the-configuration-file)
 
 
 ## Explanation how it works
