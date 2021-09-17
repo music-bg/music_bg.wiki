@@ -9,7 +9,7 @@ Table of contents:
 
 ## Explanation how it works
 
-![](https://mermaid.ink/img/eyJjb2RlIjoiZ3JhcGggTFJcbiAgICBTUkNbU291cmNlIGFsYnVtIGNvdmVyXVxuICAgIFNSQyAtLT4gfENvcHkgaW1hZ2V8IEwxQVxuICAgIFNSQyAtLT4gfENvcHkgaW1hZ2V8IEwyQVxuICAgIHN1YmdyYXBoIExheWVyIDFcbiAgICAgICAgTDFBW1Byb2Nlc3NvcjFdIC0tPiBMMUJcbiAgICAgICAgTDFCW1Byb2Nlc3NvcjJdXG4gICAgZW5kXG4gICAgc3ViZ3JhcGggTGF5ZXIgMlxuICAgICAgICBMMkFbUHJvY2Vzc29yMV0gLS0-IEwyQiAtLT4gTDJDXG4gICAgICAgIEwyQltQcm9jZXNzb3IyXVxuICAgICAgICBMMkNbUHJvY2Vzc29yM11cbiAgICBlbmRcblxuICAgIE1FUkdFUltNZXJnZSBsYXllcnNdXG5cbiAgICBMMUIgLS0-IE1FUkdFUlxuICAgIEwyQyAtLT4gTUVSR0VSXG5cbiAgICBNRVJHRVIgLS0-IFJFU1tSZXN1bHRpbmcgaW1hZ2VdIiwibWVybWFpZCI6eyJ0aGVtZSI6ImRlZmF1bHQifSwidXBkYXRlRWRpdG9yIjp0cnVlLCJhdXRvU3luYyI6dHJ1ZSwidXBkYXRlRGlhZ3JhbSI6dHJ1ZX0)
+![](https://raw.githubusercontent.com/music-bg/music_bg/master/images/wiki/processing-explain.svg)
 
 ### Wallpaper
 Every wallpaper has layers, and every layer is an image. This is the main idea.
@@ -21,6 +21,8 @@ So in config file we must define all layers and processors for each layer.
 
 Image is copied in each layer so processors can change it in a way they want.
 To form a resulting image, image is passed through all processors in a layer **sequentially**.
+
+All layers are processed in parallel to speed up building resulting image.
 
 ### Processors
 
