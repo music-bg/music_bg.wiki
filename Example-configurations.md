@@ -132,7 +132,7 @@
 ### Screenshot
 ![](https://raw.githubusercontent.com/music-bg/music_bg/master/images/wiki/config3.png)
 
-# Pop cover
+# Pop cover (music_bg_extra required)
 
 ### Config
 
