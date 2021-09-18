@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://raw.githubusercontent.com/music-bg/music_bg/master/images/logo.png" width=700>
+</div>
+
 Each plugin is simple python library. 
 Every plugin can add providers of variables and image processors.
 
