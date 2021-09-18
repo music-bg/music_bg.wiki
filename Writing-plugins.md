@@ -28,7 +28,8 @@ If you use poetry then add this to your pyproject.toml
 variable_name = "myproject.pluginmodule:variable_function"
 ```
 
-variable provider can't have any arguments and must return at least something.
+variable provider takes only one argument: current music_bg context.
+It's an instance of a class [music_bg.context.Context](https://github.com/music-bg/music_bg/blob/master/music_bg/context.py).
 
 Example of a valid variable provider:
 ```python
