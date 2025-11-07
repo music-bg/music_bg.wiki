@@ -68,7 +68,6 @@ with two layers.
   "blender": [],
   "set_command": "feh --bg-fill \"{0}\"",
   "reset_command": "nitrogen --restore",
-  "screen_resolution_command": "xrandr | grep '*' | cut -d' ' -f4 | sort --human-numeric-sort --reverse | head -n 1",
   "layers": [{
       "name": "background",
       "processors": [{
@@ -122,11 +121,6 @@ Command that executed to set new wallpaper. The "{0}" is replaced with actual pa
 ### reset_command
 
 Command to reset background to it's original state.
-
-### screen_resolution_command
-
-This command is used to determine resolution of the biggest screen. 
-This command must return a string with format as "WIDTHxHEIGHT" E.G "1920x1080".
 
 ### layers
 
